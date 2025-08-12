@@ -1,0 +1,7 @@
+{
+  "output_format": "directory",
+  "compression_enabled": true,
+  "create_summary": true,
+  "preserve_structure": true,
+  "collection_name": "sea_collection"
+}

@@ -1,0 +1,24 @@
+{
+  "timestamp": "20250811_204817",
+  "hostname": "kali",
+  "version": "1.0.0",
+  "collection_directory": "sea_collection_kali_20250811_204817",
+  "output_format": "directory_structure",
+  "versionSEA": "1.0.0",
+  "timezone": {
+    "name": "PKT",
+    "offset": "+05:00",
+    "unix_timestamp": 1754927297
+  },
+  "locale": {
+    "language": "en_US",
+    "encoding": "UTF-8"
+  },
+  "platform": {
+    "system": "Linux",
+    "release": "6.12.33+kali-amd64",
+    "version": "#1 SMP PREEMPT_DYNAMIC Kali 6.12.33-1kali1 (2025-06-25)",
+    "machine": "x86_64",
+    "processor": "Intel(R) Core(TM) i5-8350U CPU @ 1.70GHz"
+  }
+}

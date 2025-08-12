@@ -16,3 +16,9 @@ bin-release/
 # Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
 # should NOT be excluded as they contain compiler settings and other important
 # information for Eclipse / Flash Builder.
+test_outputs/test_system_info_20250812_032531/sea_collection_DESKTOP-RKISRCT_20250812_032531/blockDevices.json
+test_outputs/test_system_info_20250812_032531/sea_collection_DESKTOP-RKISRCT_20250812_032531/collectionMetadata.json
+test_outputs/test_system_info_20250812_032531/sea_collection_DESKTOP-RKISRCT_20250812_032531/cpuInformation.json
+test_outputs/test_system_info_20250812_032531/sea_collection_DESKTOP-RKISRCT_20250812_032531/systemUptime.json
+test_outputs/test_system_info_20250812_032531/sea_collection_DESKTOP-RKISRCT_20250812_032531/kernelModules.json
+test_outputs/test_system_info_20250812_032531/sea_collection_DESKTOP-RKISRCT_20250812_032531/environmentVariables.json
